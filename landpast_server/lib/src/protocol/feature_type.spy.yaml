@@ -1,0 +1,6 @@
+enum: FeatureType
+values:
+  - waterBody
+  - flood
+  - industrial
+  - landfill

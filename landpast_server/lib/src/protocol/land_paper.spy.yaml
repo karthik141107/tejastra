@@ -1,0 +1,12 @@
+class: LandPaper
+table: land_paper
+fields:
+  parcelId: int
+  year: int
+  documentNo: String
+  documentType: String
+  summary: String
+  fromParty: String
+  toParty: String
+  status: String
+  source: String

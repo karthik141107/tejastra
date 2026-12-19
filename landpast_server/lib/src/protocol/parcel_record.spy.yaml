@@ -1,0 +1,28 @@
+class: ParcelRecord
+table: parcel_record
+fields:
+  surveyNo: String
+  district: String
+  mandal: String
+  village: String
+  latitude: double
+  longitude: double
+  radiusM: double
+  zone: String
+  authority: String
+  permittedFloors: int
+  maxHeightM: double
+  floorGuidance: String
+  roadWidthM: double
+  fsiNote: String
+  soilType: String
+  groundwaterNote: String
+  seismicZone: String
+  currentHolderName: String
+  ownershipType: String
+  khataNo: String
+  landClassification: String
+  mutationStatus: String
+  extentLabel: String
+  historySummary: String
+  dataSource: String

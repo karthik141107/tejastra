@@ -1,0 +1,13 @@
+class: LandReport
+fields:
+  latitude: double
+  longitude: double
+  overallScore: int
+  verdict: String
+  waterScore: int
+  floodScore: int
+  industrialScore: int
+  landfillScore: int
+  flags: List<Flag>
+  checklist: List<String>
+  generatedAt: DateTime

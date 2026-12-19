@@ -1,0 +1,4 @@
+class: LatLngPoint
+fields:
+  latitude: double
+  longitude: double

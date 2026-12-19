@@ -1,0 +1,6 @@
+class: LandHistoryEvent
+fields:
+  year: int
+  landUse: String
+  note: String
+  source: String
