@@ -1,9 +1,0 @@
-class: Flag
-fields:
-  category: FeatureType
-  title: String
-  detail: String
-  distanceM: double
-  severity: int
-  source: String
-  confidence: double

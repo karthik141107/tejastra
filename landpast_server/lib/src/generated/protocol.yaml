@@ -1,7 +1,0 @@
-land:
-  - check:
-  - getMapOverview:
-  - checkParcel:
-  - submitReport:
-greeting:
-  - hello:

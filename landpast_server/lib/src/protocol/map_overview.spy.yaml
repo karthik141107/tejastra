@@ -1,5 +1,0 @@
-class: MapOverview
-fields:
-  riskFeatures: List<RiskFeature>
-  sampleParcels: List<ParcelRecord>
-  earthquakes: List<EarthquakeEvent>

@@ -1,0 +1,25 @@
+{
+  "name": "landpast-telangana",
+  "version": "2.0.0",
+  "private": true,
+  "description": "High-concurrency LandPast · Telangana platform (React + Vite + Leaflet/MapLibre 3D + Fastify + PostgreSQL/PostGIS + Redis)",
+  "workspaces": [
+    "packages/core",
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm run dev --workspace=@landpast/api",
+    "dev:web": "npm run dev --workspace=@landpast/web",
+    "build": "npm run build --workspace=@landpast/core && npm run build --workspace=@landpast/api && npm run build --workspace=@landpast/web",
+    "build:pages": "npm run build --workspace=@landpast/core && npm run build:pages --workspace=@landpast/web",
+    "typecheck": "npm run typecheck --workspace=@landpast/core && npm run typecheck --workspace=@landpast/api && npm run typecheck --workspace=@landpast/web",
+    "test": "npm run build --workspace=@landpast/core && npm run test --workspace=@landpast/api"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "overrides": {
+    "cookie": "1.0.2"
+  }
+}

@@ -1,8 +1,0 @@
-class: CommunityReport
-table: community_report
-fields:
-  type: FeatureType
-  note: String
-  latitude: double
-  longitude: double
-  createdAt: DateTime

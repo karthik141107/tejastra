@@ -1,19 +1,27 @@
-# Files and directories created by pub
-.dart_tool/
-.packages
+# Dependencies
+node_modules/
 
-# Pubspec overrides
-pubspec_overrides.yaml
+# Builds & caches
+dist/
+build/
+.vite/
+*.tsbuildinfo
 
-# Agents
-.dart_skills/
-.agents/
-.claude/
-.gemini/
-.cursor/
-.vscode/mcp.json
-.codex/
-.mcp.json
+# Environment & secrets
+.env
+.env.*
+!.env.example
 
-# Serverpod Cloud CLI
-.scloud/
+# Local runtime data
+data/
+*.sqlite
+*.db
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
