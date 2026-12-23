@@ -50,6 +50,10 @@ tejastra/
 
 ## Quick Start (Local Development)
 
+On Windows, simply double-click **`start.bat`** (or run `.\start.ps1` in PowerShell) — it automatically locates Node.js/npm, starts both the API (`http://localhost:8080`) and Web app (`http://localhost:5173`), and opens your browser.
+
+Or run manually in two terminals (if `npm` is on your `PATH`):
+
 ```bash
 npm install
 npm run build
