@@ -23,18 +23,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-          cache: npm
 
-      # Use `npm install` instead of `npm ci` because package-lock.json was created on Windows
-      # and npm omits Linux optional binaries (@rollup/rollup-linux-x64-gnu, @esbuild/linux-x64).
+      # Regenerate lockfile on Linux so optional native binaries (@rollup/rollup-linux-x64-gnu,
+      # @esbuild/linux-x64) are installed (workaround for npm/cli#4828 with Windows lockfiles).
       - name: Install dependencies
-        run: npm install --no-audit --no-fund
+        run: rm -f package-lock.json && npm install --no-audit --no-fund
 
       - name: Build static web bundle for GitHub Pages
         env:
           # Optional: set repository variable VITE_API_URL to connect to a hosted Fastify API.
           VITE_API_URL: ${{ vars.VITE_API_URL }}
-        run: npm run build:pages
+        run: |
+          if ! npm run build:pages > /tmp/pages-build.log 2>&1; then
+            cat /tmp/pages-build.log
+            echo "::error::$(tail -n 25 /tmp/pages-build.log | tr '\n' ' ')"
+            exit 1
+          fi
+          cat /tmp/pages-build.log
 
       - uses: actions/upload-pages-artifact@v3
         with:
